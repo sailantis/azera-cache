@@ -81,7 +81,6 @@ class ApcuCache implements CacheInterface
     public function clear(): bool
     {
         // Only delete keys bearing our prefix.
-        $it = null;
         foreach (apcu_cache_info(false)['cache_list'] ?? [] as $entry) {
             $name = $entry['info'] ?? null;
             if (is_string($name) && str_starts_with($name, $this->prefix)) {
