@@ -8,8 +8,8 @@
     ],
     "require": {
       "php": ">=8.2",
-        "sailantis/azera-framework": "dev-main",
-        "psr/simple-cache": "3.0"
+        "sailantis/azera-framework": "^0.4.1 || dev-main",
+        "psr/simple-cache": "^3.0"
     },
     "require-dev": {
         "phpunit/phpunit": "^10.5"
@@ -23,6 +23,16 @@
     "minimum-stability": "dev",
     "prefer-stable": true,
     "license": "MIT",
+    "homepage": "https://github.com/sailantis/azera-cache",
+    "support": {
+        "issues": "https://github.com/sailantis/azera-cache/issues",
+        "source": "https://github.com/sailantis/azera-cache"
+    },
+    "authors": [
+        {
+            "name": "Sailantis"
+        }
+    ],
     "autoload": {
         "psr-4": {
             "Azera\\Cache\\Backend\\": "src/Backend/",

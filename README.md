@@ -21,11 +21,8 @@ All backends implement `\Psr\SimpleCache\CacheInterface` directly (per `patterns
 
 ## Installation
 
-```json
-{
-    "repositories": [{ "type": "path", "url": "../azera-cache" }],
-    "require": { "sailantis/azera-cache": "dev-main" }
-}
+```bash
+composer require sailantis/azera-cache
 ```
 
 ## License
