@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.7.0] - 2026-12-02
+
+No code changes. This release realigns the version number with `sailantis/azera-framework` 0.7.0 and widens the framework requirement to `^0.7`.
+
 ## [0.4.2] - 2026-11-16
 
 First tagged release. Version numbers follow `sailantis/azera-framework`.
